@@ -1,0 +1,15 @@
+---
+title: "Research notes"
+---
+
+::: {.research-note-entry}
+May 2025
+
+## [Receptor signalling and molecular mechanisms](science.qmd)
+:::
+
+::: {.research-note-entry}
+January 2024
+
+## [Melanoma outcomes and survival analysis](survival.qmd)
+:::

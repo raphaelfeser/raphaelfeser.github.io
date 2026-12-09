@@ -1,7 +1,6 @@
 ---
 title: Raphael Feser
 subtitle: "PharmD | PhD Candidate<br>Computational Biophysics<br>University of Geneva"
-description: "<p align='left'>I am currently a PhD candidate in <strong>pharmaceutical sciences</strong> at the University of Geneva. I study receptor function in drug-relevant systems through biomolecular modelling, and I also work on a melanoma clinical research manuscript arising from earlier applied biostatistics research.</p>"
 image: moi2.jpg
 format:
   html:
@@ -22,7 +21,7 @@ about:
       href: mailto:raphael.feser@unige.ch
 ---
 
-<meta name="description" content="Raphael Feser. PharmD and PhD candidate in pharmaceutical sciences and computational biophysics at the University of Geneva, studying receptor function through biomolecular modelling and melanoma clinical research arising from earlier applied biostatistics work.">
+<meta name="description" content="Raphael Feser is a pharmacist and PhD candidate in pharmaceutical sciences researching GPCR signalling and regulation through molecular dynamics simulations.">
 
 <meta name="google-site-verification" content="KCgw2pt--nBaqC9akJgiNdvZABMkconuRXWspqaCp4Y" />
 
@@ -45,46 +44,13 @@ about:
 </script>
 
 
-### Research focus
+I am a pharmacist with experience in community pharmacy, and I am currently a PhD candidate in Pharmaceutical Sciences. My research focuses on the molecular mechanisms underlying the signalling and regulation of G protein-coupled receptors (GPCRs) from a biophysical perspective, primarily using molecular dynamics (MD) simulations.
 
-Many medically important receptors are dynamic rather than rigid. Small molecular changes can alter their function, drug response, and downstream biological effects in ways that are difficult to observe directly.
+As these simulations generate large, complex datasets, I often use artificial intelligence (AI) in my exploratory analysis. I use machine learning techniques, including neural networks, to identify patterns in the data that can inform my interpretation and help uncover simpler physical descriptors.
 
-My main focus is molecular modelling in drug-relevant receptor systems. I also work on a melanoma clinical research manuscript arising from earlier applied biostatistics research.
+My interest in quantitative approaches extends beyond biophysics. I have worked with researchers in Switzerland, the UK and Australia on projects involving statistics and biostatistics. Outside academia, I have also contributed to a marketing consultancy project with SO & COMPANY in South Korea.
 
-### Current PhD research
-
-I study how small changes in signalling molecules can cause the same immune-cell receptor to trigger different cellular responses. Using CCR5 as a case study, I examine how these molecular differences reshape receptor behaviour and downstream effects, with implications for rational drug design.
-
-```{=html}
-<a class="btn-outline" href="science.html">Interactive viewer</a>
-```
-
-### Earlier research
-
-This project began during an earlier internship in biostatistics and is now being prepared as a manuscript. We study whether sentinel lymph node biopsy is justified by measurable improvement in outcomes, given that surgical procedures also carry risks. We address this using time-to-event analyses in large melanoma cohorts.
-
-```{=html}
-<a class="btn-outline" href="survival.html">Interactive viewer</a>
-```
-
-### How I study these questions
-
-```{=html}
-<div class="method-pills">
-  <span class="method-pill">Molecular dynamics</span>
-  <span class="method-pill">Enhanced sampling</span>
-  <span class="method-pill">Free-energy calculations</span>
-  <span class="method-pill">Machine learning</span>
-  <span class="method-pill">Docking</span>
-  <span class="method-pill">Biomolecular modelling</span>
-  <span class="method-pill">Structural analysis</span>
-  <span class="method-pill">Protein language models</span>
-  <!-- <span class="method-pill">Cox models</span>
-  <span class="method-pill">Propensity score methods</span> -->
-  <span class="method-pill">Statistical simulation for method evaluation</span>
-  <span class="method-pill">Survival analysis</span>
-</div>
-```
+Beyond research, my background in pharmacy has sparked a broader interest in health professions advocacy and global health. For instance, I attended the WHO’s 77th World Health Assembly, where I delivered a statement on Immunization Agenda 2030.
 
 ```{=html}
 <details class="cv-details">
@@ -109,13 +75,15 @@ This project began during an earlier internship in biostatistics and is now bein
       <li><strong>Trainee Pharmacist</strong> &middot; Pharmacie de L'Ile</li>
       <li><strong>Teaching &amp; Research Assistant</strong> &middot; University of Geneva</li>
       <li><strong>Laboratory Assistant</strong> &middot; Firmenich SA</li>
+      <li><strong>Product Marketing Campaign</strong> &middot; SO &amp; COMPANY, South Korea</li>
     </ul>
   </div>
 
   <div class="cv-group">
     <p class="cv-group-label">Research</p>
     <ul class="cv-list">
-      <li><strong>Master's Thesis in Computational Biophysics</strong> &middot; UCL &middot; Prof. Haider &amp; Prof. Gervasio</li>
+      <li><strong>PhD Research in Biomolecular Modelling</strong> &middot; University of Geneva <span class="cv-date">Ongoing</span></li>
+      <li><strong>Master's Thesis in Computational Biophysics</strong> &middot; UCL &middot; Prof. Haider</li>
       <li><strong>Research Assistant in Statistics</strong> &middot; UNIGE &middot; Prof. Guerrier</li>
       <li><strong>Research Internship in Biostatistics</strong> &middot; Melanoma Institute Australia &middot; Prof. Lo</li>
       <li><strong>Open Synthesis Network</strong> &middot; DNDi &amp; UNIGE</li>
@@ -124,7 +92,7 @@ This project began during an earlier internship in biostatistics and is now bein
 
   <div class="cv-group">
     <p class="cv-group-label">Outreach</p>
-    <p class="cv-outreach">Non-profit involvement in pharmacy student advocacy and global health. <a href="./about.html#outreach-activities" target="_blank">See more →</a></p>
+    <p class="cv-outreach">Non-profit involvement in pharmacy student advocacy and global health. <a href="./about.html">See more →</a></p>
   </div>
 
 </div>

@@ -150,9 +150,9 @@ format:
     <h2 class="chapter-title">From structure to dynamics.</h2>
     <div class="chapter-body">
       <p>
-        GPCRs are not rigid structures. They fluctuate between many shapes, only some of which can
-        signal. Ligands influence this balance by stabilising particular conformations. The outward
-        motion of the intracellular helix observed above reflects a shift toward an active state.
+        GPCRs sample different shapes over time. Ligand binding can shift how often each shape occurs
+        and how readily the receptor engages signalling proteins. The outward position of the
+        highlighted helix is associated with an active conformation.
       </p>
       <p>
         Molecular dynamics simulations describe how atoms move over time using physics-based

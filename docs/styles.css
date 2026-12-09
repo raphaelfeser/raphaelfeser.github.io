@@ -366,6 +366,31 @@ h1, h2, h3, h4, h5 {
   font-size: 0.82rem;
   color: var(--color-text-muted);
 }
+.research-note-entry {
+  margin: 2.5rem 0 4.5rem;
+}
+.research-note-entry + .research-note-entry {
+  margin-top: 4.5rem;
+}
+.research-note-entry p {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+.research-note-entry h2 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+.research-note-entry h2 a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+.research-note-entry h2 a:hover,
+.research-note-entry h2 a:focus-visible {
+  color: var(--color-accent-dk);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 @media (max-width: 700px) {
   .project-grid,
   .output-grid {

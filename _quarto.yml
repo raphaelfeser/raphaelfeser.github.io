@@ -9,19 +9,16 @@ project:
 website:
   title: "Raphael Feser"
   site-url: https://raphaelfeser.github.io/
-  description: "Raphael Feser. PharmD and PhD candidate in computational biophysics working on receptor signalling and melanoma outcomes."
+  description: "Raphael Feser. Pharmacist and PhD candidate in pharmaceutical sciences researching GPCR signalling and regulation."
   open-graph: true
   twitter-card: true
+  search: false
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - text: Research
-        menu:
-          - href: science.qmd
-            text: Receptor signalling
-          - href: survival.qmd
-            text: Melanoma outcomes
+      - href: notes.qmd
+        text: Research notes
       - href: about.qmd
         text: Activities
 
